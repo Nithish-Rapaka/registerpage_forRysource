@@ -126,7 +126,7 @@ def register_page(request):
         roll_no = request.POST.get("roll_no")
         year = request.POST.get("year")
 
-        roll_pattern = r'^\d{3}[tT]\d[aA]12(?:0[1-9]|[1-9][0-9]|[a-dA-D][0-9])$'
+        roll_pattern = r'^\d+[tT]\d[aA]\d{2}(?:[a-zA-Z]\d|\d{2})$'
         if not re.match(roll_pattern, roll_no):
             return render(request, "register.html", {
                 "available_seats": workshop.available_seats,
