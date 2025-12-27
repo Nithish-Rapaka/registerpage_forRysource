@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,.25);
+        }
+        .code {
+            font-size: 48px;
+            font-weight: bold;
+            color: #f97316;
+            letter-spacing: 6px;
+            margin: 15px 0;
+        }
+        .email-note {
+            margin-top: 10px;
+            color: #555;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Registration Successful 🎉</h2>
+    <p>Your unique registration code</p>
+
+    <div class="code">{{ code }}</div>
+
+    <p class="email-note">
+        📧 Please check your registered email for complete details.
+    </p>
+
+    <p>Please save this code for future reference</p>
+</div>
+
+</body>
+</html>
